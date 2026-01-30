@@ -1,0 +1,29 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: aquamarine;
+}
+h1{}
+p{}
+section{}
+article{}
+
+.intro{}
+.red{}
+.brown{}
+.content{}
+.yellow{}
+
+#title{}
+
+/*kombinasi*/
+/*berlaku pada p dalam 
+class content*/
+.content p{
+    color: rgb(255, 130, 157);
+}
+/*hanya berlaku pada section dengan class
+content*/
+
+section.content {
+    font-weight: 400;
+}
